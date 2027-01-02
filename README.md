@@ -27,19 +27,19 @@ However, since there is no independent discussion group for Uyghur, you may stil
 
 **In preparation:**
 
-- **`hni_cn`: Hani**, Haniqdaoq
 - **`bca_cn`: Bai language (Central)**, Baip ngvp zix (Jiz cuil)
 - **`bfs_cn`: Bai Language (Southern)**, Baip ngvp zix (Dallit)
-- **`lis_cn`: Lisu (Fraser script)**, ꓡꓲꓢꓴ
 - **`pcc_cn`: Bouyei**, Haausqyaix
-- **`kmc_cn`: Kam Language (Standard Dong)**, Gaeml
-- **`khb_cn`: Tai Lü**, ᦅᧄᦺᦑᦟᦹᧉ
-- **`tdd_cn`: Tai Nüa**, ᥑᥣᥛᥰ ᥖᥭᥰ ᥘᥫᥴ
-- **`lic_cn`: Hlai**, Hlai
+- **`hni_cn`: Hani**, Haniqdaoq
+- **`lic_cn`: Hlai**, tun hlai
 - **`ium_cn`: Iu Mien**, Iu Mienh
-- **`kk_cn`: Kazakh (China)**, قازاقشا
+- **`kmc_cn`: Kam Language (Southern)**, Gaeml
+- **`kk_cn`: Kazakh (China)**, قازاق تىلى
 - **`ko_cn`: Korean (Yanbian)**, 조선어
+- **`lis_cn`: Lisu (Fraser script)**, ꓡꓲ-ꓢꓴ
 - **`mnc_cn`: Manchu**, ᠮᠠᠨᠵᡠ ᡤᡳᠰᡠᠨ
+- **`khb_cn`: Tai Lü**, ᦅᧄᦑᦺᦟᦹᧉ
+- **`tdd_cn`: Tai Nüa**, ᥑᥣᥛᥰ ᥖᥭᥰ ᥘᥫᥴ
 
 If you need another language added, please contact the project maintainers.
 
