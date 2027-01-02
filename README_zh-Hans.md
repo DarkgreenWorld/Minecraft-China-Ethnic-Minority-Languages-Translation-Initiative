@@ -26,21 +26,20 @@
 - **`vi_hani`: 京语/越南语（喃字）**, 㗂京/㗂越（𡨸喃）
 
 **筹备中:**
-
-- **`hni_cn`: 哈尼语**, Haniqdaoq
 - **`bca_cn`: 白语（中部）**, Baip ngvp zix (Jiz cuil)
 - **`bfs_cn`: 白语（南部）**, Baip ngvp zix (Dallit)
-- **`lis_cn`: 傈僳语（老傈僳文）**, ꓡꓲꓢꓴ
-- **`pcc_cn`: 布依语**, Haausqyaix
 - **`kmc_cn`: 侗语（南部）**, Gaeml
-- **`khb_cn`: 傣泐语**, ᦅᧄᦺᦑᦟᦹᧉ
+- **`khb_cn`: 傣仂语**, ᦅᧄᦑᦺᦟᦹᧉ
 - **`tdd_cn`: 傣那语**, ᥑᥣᥛᥰ ᥖᥭᥰ ᥘᥫᥴ
-- **`lic_cn`: 黎语（哈方言）**, Hlai
-- **`ium_cn`: 勉语**, Iu Mienh
+- **`hni_cn`: 哈尼语**, Haniqdaoq
 - **`kk_cn`: 哈萨克语（中国）**, قازاقشا
 - **`ko_cn`: 朝鲜语（延边）**, 조선어
+- **`lis_cn`: 傈僳语（老傈僳文）**, ꓡꓲ-ꓢꓴ
+- **`lic_cn`: 黎语**, Hlai
 - **`mnc_cn`: 满语**, ᠮᠠᠨᠵᡠ ᡤᡳᠰᡠᠨ
-
+- **`ium_cn`: 勉语**, Iu Mienh
+- **`pcc_cn`: 布依语**, Haausqyaix
+  
 其他语言若有需求可联系项目管理员添加。
 
 本项目与Mojang或Microsoft没有隶属关系。
