@@ -21,10 +21,8 @@ However, since there is no independent discussion group for Uyghur, you may stil
 - **`zha_cn`: Zhuang Language**, Vahcuengh
 - **`hmn_cn`: Hmong (Sichuan, Yunnan and Guizhou)**, Lol Hmongb
 - **`hmn_rpa`: Hmong (RPA)**, lus Hmoob
-- **`kk_cn`: Kazakh (China)**, قازاقشا
 - **`mn_cn`: Mongolian (Traditional Mongolian script)**, ᠮᠣᠩᠭᠣᠯ ᠬᠡᠯᠡ (ᠦᠢᠭᠣᠷᠵᠢᠨ ᠮᠣᠩᠭᠣᠯ ᠪᠢᠴᠢᠭ)
 - **`ko_kore`: Korean (mixed script)**, 朝鮮語（漢諺混寫）
-- **`ko_cn`: Korean (Yanbian)**, 조선어
 - **`vi_hani`: Jing/Vietnamese (Chữ Nôm)**, 㗂京/㗂越（𡨸喃）
 
 **In preparation:**
@@ -39,6 +37,8 @@ However, since there is no independent discussion group for Uyghur, you may stil
 - **`tdd_cn`: Tai Nüa**, ᥑᥣᥛᥰ ᥖᥭᥰ ᥘᥫᥴ
 - **`lic_cn`: Hlai**, Hlai
 - **`ium_cn`: Iu Mien**, Iu Mienh
+- **`kk_cn`: Kazakh (China)**, قازاقشا
+- **`ko_cn`: Korean (Yanbian)**, 조선어
 - **`mnc_cn`: Manchu**, ᠮᠠᠨᠵᡠ ᡤᡳᠰᡠᠨ
 
 If you need another language added, please contact the project maintainers.
